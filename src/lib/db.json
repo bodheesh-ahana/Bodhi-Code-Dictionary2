@@ -1,0 +1,135 @@
+[
+  {
+    "id": "1",
+    "title": "React useState Hook",
+    "language": "javascript",
+    "code": "import React, { useState } from 'react';\n\nfunction Counter() {\n  const [count, setCount] = useState(0);\n\n  return (\n    <div>\n      <p>You clicked {count} times</p>\n      <button onClick={() => setCount(count + 1)}>\n        Click me\n      </button>\n    </div>\n  );\n}",
+    "description": "Basic useState hook example for React functional components",
+    "tags": [
+      "react",
+      "hooks",
+      "useState"
+    ],
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2026-02-20T10:58:10.463Z",
+    "usage": {
+      "timesUsed": 1,
+      "successRate": 100,
+      "lastUsed": "2026-02-20T10:58:10.440Z"
+    }
+  },
+  {
+    "id": "2",
+    "title": "Python List Comprehension",
+    "language": "python",
+    "code": "# Traditional approach\nsquares = []\nfor x in range(10):\n    squares.append(x ** 2)\n\n# List comprehension\nsquares = [x ** 2 for x in range(10)]\n\n# With condition\neven_squares = [x ** 2 for x in range(10) if x % 2 == 0]",
+    "description": "Python list comprehension examples",
+    "tags": [
+      "python",
+      "list-comprehension",
+      "basics"
+    ],
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z",
+    "usage": {
+      "timesUsed": 0,
+      "successRate": 100,
+      "lastUsed": "2024-01-01T00:00:00.000Z"
+    }
+  },
+  {
+    "id": "3",
+    "title": "CSS Flexbox Center",
+    "language": "css",
+    "code": ".center {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  min-height: 100vh;\n}\n\n/* Alternative: Grid */\n.center-grid {\n  display: grid;\n  place-items: center;\n  min-height: 100vh;\n}",
+    "description": "Different ways to center elements with CSS",
+    "tags": [
+      "css",
+      "flexbox",
+      "grid",
+      "centering"
+    ],
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z",
+    "usage": {
+      "timesUsed": 0,
+      "successRate": 100,
+      "lastUsed": "2024-01-01T00:00:00.000Z"
+    }
+  },
+  {
+    "title": "test sniopet",
+    "language": "javascript",
+    "code": "asdaddfaasdfasdaasdadsf\nsdf\nsdf\ndf\n\nasd",
+    "description": "testing",
+    "tags": [
+      "tst"
+    ],
+    "id": "1771584149524",
+    "createdAt": "2026-02-20T10:42:29.524Z",
+    "updatedAt": "2026-02-20T10:42:29.524Z",
+    "usage": {
+      "timesUsed": 0,
+      "successRate": 100,
+      "lastUsed": "2026-02-20T10:42:29.524Z"
+    }
+  },
+  {
+    "title": "Test ID Generation",
+    "language": "javascript",
+    "code": "console.log(\"Testing ID generation\");",
+    "description": "Testing automatic ID creation",
+    "tags": [
+      "test",
+      "id"
+    ],
+    "id": "1771584342650",
+    "createdAt": "2026-02-20T10:45:42.650Z",
+    "updatedAt": "2026-02-20T10:45:42.650Z",
+    "usage": {
+      "timesUsed": 0,
+      "successRate": 100,
+      "lastUsed": "2026-02-20T10:45:42.650Z"
+    }
+  },
+  {
+    "title": "AADSASD",
+    "language": "java",
+    "code": "ASDFCASDCSDCASDDASD\nSDFDSF\nSD\n\nDSF\nD\nDS\nD\nD\nS\nDD\nSD\nD\nS\nD\nD\n\nD\nSD\nDS\nD\nSDD\nD",
+    "description": "TST",
+    "tags": [
+      "TEST"
+    ],
+    "updatedAt": "2026-02-20T11:15:51.231Z",
+    "aiComparison": {
+      "prompt": "ASDASFASDFASFASFASFSDFSA",
+      "preference": "ai",
+      "notes": "ASDFASDFASDFWEDFCWESDFWESRWERFWERFWESR"
+    },
+    "id": "1771586151230",
+    "createdAt": "2026-02-20T11:15:51.231Z",
+    "usage": {
+      "timesUsed": 0,
+      "successRate": 100,
+      "lastUsed": "2026-02-20T11:15:51.231Z"
+    }
+  },
+  {
+    "title": "er diagram",
+    "language": "sql",
+    "code": "User\n ├── id\n ├── name\n ├── email\n └── password\n\nProduct\n ├── id\n ├── name\n ├── price\n └── categoryId\n\nCategory\n ├── id\n └── name\n\nOrder\n ├── id\n ├── userId\n ├── totalAmount\n └── status\n\nOrderItems\n ├── orderId\n ├── productId\n └── quantity",
+    "description": "wire frame diagram of project",
+    "tags": [
+      "er diagram",
+      "flow chart"
+    ],
+    "updatedAt": "2026-02-20T11:18:37.584Z",
+    "id": "1771586317584",
+    "createdAt": "2026-02-20T11:18:37.584Z",
+    "usage": {
+      "timesUsed": 0,
+      "successRate": 100,
+      "lastUsed": "2026-02-20T11:18:37.584Z"
+    }
+  }
+]
